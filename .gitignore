@@ -1,0 +1,3 @@
+leads/
+*.pyc
+__pycache__/

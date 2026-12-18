@@ -1,3 +1,5 @@
 leads/
 *.pyc
 __pycache__/
+OUTREACH.md
+LEADS.csv
